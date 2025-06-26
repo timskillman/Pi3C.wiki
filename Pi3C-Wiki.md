@@ -1,4 +1,4 @@
-# ****Welcome to the Pi3C wiki!****
+# ****Welcome to the Pi3C wiki****
 
 ___26th July 2025___
 
