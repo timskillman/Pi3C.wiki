@@ -1,6 +1,6 @@
 ****Welcome to the Pi3C wiki!****
 
-__26th July 2025__
+___26th July 2025___
 
 I know - it's been a long, long time!  But, I've always loved this project and hope to continue it with your help!
 
